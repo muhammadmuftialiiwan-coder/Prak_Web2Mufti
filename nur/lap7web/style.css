@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #ffe6f2; /* pink muda */
+}
+
+h2, h3 {
+    text-align: left;
+    color: #cc2e7e; /* pink keunguan elegan */
+}
+
+.container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 700px;
+    box-shadow: 0 0 10px rgba(255, 105, 180, 0.3); /* hotpink shadow */
+    border-top: 5px solid #ff66b2; /* pink utama */
+}
+
+input, button {
+    width: 97%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ffb3d9; /* pink lembut */
+    background: #fff0f7;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ff66b2;
+    box-shadow: 0 0 5px rgba(255, 102, 178, 0.5);
+}
+
+button {
+    cursor: pointer;
+    background: #ff66b2; /* pink utama */
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #cc2e7e; /* pink lebih gelap */
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ffcce6;
+}
+
+th {
+    background: #ff66b2; /* pink cerah */
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 9px;
+    background: #fff7fb; /* pink sangat muda */
+}
+
+/* BUTTON DELETE */
+a.btn {
+    padding: 6px 10px;
+    background: #d9368b; /* pink gelap pekat */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+a.btn:hover {
+    background: #b02c72;
+}
+
+/* BUTTON EDIT */
+a.edit {
+    background: #ff85c2; /* pink keemasan */
+}
+a.edit:hover {
+    background: #e673ad;
+}
+
+/* BUTTON PESAN */
+a.btn-pesan {
+    padding: 6px 10px;
+    background: #ff99cc; /* pink manis */
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+a.btn-pesan:hover {
+    background: #e673ad;
+}

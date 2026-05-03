@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #fff8e1; /* kuning muda */
+}
+
+h2, h3 {
+    text-align: left;
+    color: #b8860b; /* emas gelap */
+}
+
+.container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 700px;
+    box-shadow: 0 0 10px rgba(200, 150, 0, 0.3);
+    border-top: 5px solid #d4a017; /* garis emas */
+}
+
+input, button {
+    width: 97%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #e1c778; /* emas muda */
+    background: #fffdf4;
+}
+
+input:focus {
+    outline: none;
+    border-color: #d4a017;
+    box-shadow: 0 0 5px rgba(212, 160, 23, 0.5);
+}
+
+button {
+    cursor: pointer;
+    background: #d4a017; /* emas utama */
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #b8860b;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #e6d39a;
+}
+
+th {
+    background: #d4a017; /* emas */
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 9px;
+    background: #fffdf5;
+}
+
+/* BUTTON DELETE */
+a.btn {
+    padding: 6px 10px;
+    background: #c28700; /* emas pekat */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+a.btn:hover {
+    background: #8f6500;
+}
+
+/* BUTTON EDIT */
+a.edit {
+    background: #e6b800; /* kuning keemasan */
+}
+a.edit:hover {
+    background: #c49a00;
+}
+
+/* BUTTON PESAN */
+a.btn-pesan {
+    padding: 6px 10px;
+    background: #f7c843;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+a.btn-pesan:hover {
+    background: #d9a821;
+}

@@ -1,0 +1,66 @@
+<style>
+body {
+    background:pink;
+    font-family: Arial, sans-serif;
+}
+
+/* GRID untuk 8 tabel pertama */
+.grid-container {
+    width: 95%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 kolom */
+    gap: 25px;
+}
+
+/* GRID untuk 2 tabel di bawah */
+.grid-container-bottom {
+    width: 70%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+    gap: 25px;
+}
+
+.card-besar {
+    width: 100%;        /* mengikuti ukuran grid, bukan fixed */
+    margin: 0;
+    padding: 10px;
+    background: beige;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Kotak putih berisi tabel */
+.card {
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.tabel {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.tabel td {
+    border: 2px solid black;
+    padding: 10px 15px;
+}
+
+.judul {
+    font-size: 22px;
+    padding: 12px;
+}
+
+.alert {
+    background: #f6d1d1;
+    border-left: 6px solid #c73426;
+    padding: 18px 20px;
+    font-size: 17px;
+    border-radius: 10px;
+    margin-top: -10px;
+}
+
+</style>
