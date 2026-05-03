@@ -14,6 +14,17 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
+// Route bawaan Laravel (biarkan saja)
 Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
     return $request->user();
+});
+
+/**
+ * Route untuk Praktikum Modul 1
+ * Endpoint: http://127.0.0.1:8000/api/test
+ */
+Route::get('test', function () {
+    return response()->json([
+        'message' => 'OK'
+    ]);
 });
