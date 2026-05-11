@@ -1,11 +1,9 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+// DUA BARIS DI BAWAH INI ADALAH KUNCI AGAR TIDAK ERROR 500
+use App\Http\Controllers\CategoryController;
+use App\Http\Controllers\ItemController;
 
-Route::get('/test', function () {
-    return response()->json([
-        'message' => 'OK',
-        'nama' => 'Muhammad Mufti Ali Iwan',
-        'nim' => '60200124168'
-    ]);
-});
+Route::apiResource('categories', CategoryController::class);
+Route::apiResource('items', ItemController::class);
